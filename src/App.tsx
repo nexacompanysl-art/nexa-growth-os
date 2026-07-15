@@ -12,7 +12,7 @@ import WeeklyReview from './components/WeeklyReview';
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/nexa-growth-os">
       <AppProvider>
         <div style={{ display: 'flex', height: '100vh', overflow: 'hidden', backgroundColor: '#09090B' }}>
           <Sidebar />
